@@ -1,0 +1,330 @@
+{
+    "levelNumber": 1,
+    "chapterNumber": 1,
+    "chapterLocalizationKey": "chapter.1",
+    "messyRoomPath": "rooms/room_level1_messy.png",
+    "cleanRoomPath": "rooms/room_level1_clean.png",
+    "initialActiveBoxes": 2,
+    "maxActiveBoxes": 3,
+    "baseTrayCapacity": 5,
+    "maxTrayCapacity": 7,
+    "rewardCoins": 60,
+    "introDialogueKey": "mira.intro_l1",
+    "completeDialogueKey": "mira.clean_done",
+    "boxRequests": [
+        {
+            "categoryId": "cat_bathrobe",
+            "requiredCount": 6
+        },
+        {
+            "categoryId": "cat_slippers",
+            "requiredCount": 6
+        },
+        {
+            "categoryId": "cat_towel",
+            "requiredCount": 6
+        },
+        {
+            "categoryId": "cat_hanger",
+            "requiredCount": 6
+        },
+        {
+            "categoryId": "cat_soap",
+            "requiredCount": 6
+        },
+        {
+            "categoryId": "cat_book",
+            "requiredCount": 6
+        }
+    ],
+    "placements": [
+        {
+            "itemId": "soap_peach",
+            "x": 1.5499999523162842,
+            "y": 2.6500000953674318,
+            "rotationZ": 4.0,
+            "scaleMultiplier": 0.9399999976158142,
+            "sortingOrder": 34
+        },
+        {
+            "itemId": "book_coral",
+            "x": 2.380000114440918,
+            "y": 2.2200000286102297,
+            "rotationZ": -8.0,
+            "scaleMultiplier": 0.9200000166893005,
+            "sortingOrder": 45
+        },
+        {
+            "itemId": "book_open_blue",
+            "x": -0.6499999761581421,
+            "y": 0.949999988079071,
+            "rotationZ": -6.0,
+            "scaleMultiplier": 1.0199999809265137,
+            "sortingOrder": 78
+        },
+        {
+            "itemId": "soap_pump",
+            "x": -1.4199999570846558,
+            "y": 0.7200000286102295,
+            "rotationZ": 5.0,
+            "scaleMultiplier": 0.9599999785423279,
+            "sortingOrder": 82
+        },
+        {
+            "itemId": "book_notebook",
+            "x": -2.2200000286102297,
+            "y": 0.3499999940395355,
+            "rotationZ": 11.0,
+            "scaleMultiplier": 1.0,
+            "sortingOrder": 92
+        },
+        {
+            "itemId": "towel_mint",
+            "x": -0.07999999821186066,
+            "y": 0.47999998927116396,
+            "rotationZ": -9.0,
+            "scaleMultiplier": 0.9800000190734863,
+            "sortingOrder": 90
+        },
+        {
+            "itemId": "hanger_pink",
+            "x": -1.1200000047683716,
+            "y": 0.11999999731779099,
+            "rotationZ": 8.0,
+            "scaleMultiplier": 1.0199999809265137,
+            "sortingOrder": 97
+        },
+        {
+            "itemId": "soap_bar",
+            "x": -2.950000047683716,
+            "y": -0.05000000074505806,
+            "rotationZ": -7.0,
+            "scaleMultiplier": 0.9599999785423279,
+            "sortingOrder": 102
+        },
+        {
+            "itemId": "book_coral",
+            "x": -1.8200000524520875,
+            "y": -0.3499999940395355,
+            "rotationZ": 6.0,
+            "scaleMultiplier": 1.0,
+            "sortingOrder": 111
+        },
+        {
+            "itemId": "towel_yellow",
+            "x": -0.5199999809265137,
+            "y": -0.2199999988079071,
+            "rotationZ": 10.0,
+            "scaleMultiplier": 0.9599999785423279,
+            "sortingOrder": 106
+        },
+        {
+            "itemId": "hanger_wood",
+            "x": -2.549999952316284,
+            "y": -0.6800000071525574,
+            "rotationZ": -12.0,
+            "scaleMultiplier": 0.9800000190734863,
+            "sortingOrder": 118
+        },
+        {
+            "itemId": "soap_peach",
+            "x": -1.2999999523162842,
+            "y": -0.7799999713897705,
+            "rotationZ": 4.0,
+            "scaleMultiplier": 0.949999988079071,
+            "sortingOrder": 122
+        },
+        {
+            "itemId": "bathrobe_mint",
+            "x": -0.6200000047683716,
+            "y": -1.5499999523162842,
+            "rotationZ": 6.0,
+            "scaleMultiplier": 1.0399999618530274,
+            "sortingOrder": 139
+        },
+        {
+            "itemId": "hanger_yellow",
+            "x": -0.15000000596046449,
+            "y": -1.25,
+            "rotationZ": -14.0,
+            "scaleMultiplier": 0.9599999785423279,
+            "sortingOrder": 132
+        },
+        {
+            "itemId": "towel_peach",
+            "x": -1.1200000047683716,
+            "y": -2.0199999809265138,
+            "rotationZ": 9.0,
+            "scaleMultiplier": 0.9800000190734863,
+            "sortingOrder": 152
+        },
+        {
+            "itemId": "slippers_blue",
+            "x": -1.5800000429153443,
+            "y": -2.8499999046325685,
+            "rotationZ": -6.0,
+            "scaleMultiplier": 1.0199999809265137,
+            "sortingOrder": 171
+        },
+        {
+            "itemId": "book_notebook",
+            "x": -0.6800000071525574,
+            "y": -3.119999885559082,
+            "rotationZ": 14.0,
+            "scaleMultiplier": 0.9800000190734863,
+            "sortingOrder": 179
+        },
+        {
+            "itemId": "bathrobe_blue",
+            "x": 0.41999998688697817,
+            "y": -2.25,
+            "rotationZ": -8.0,
+            "scaleMultiplier": 1.0199999809265137,
+            "sortingOrder": 158
+        },
+        {
+            "itemId": "slippers_lavender",
+            "x": 0.25,
+            "y": -3.049999952316284,
+            "rotationZ": 8.0,
+            "scaleMultiplier": 1.0199999809265137,
+            "sortingOrder": 176
+        },
+        {
+            "itemId": "hanger_pink",
+            "x": -0.9200000166893005,
+            "y": -3.6500000953674318,
+            "rotationZ": -10.0,
+            "scaleMultiplier": 1.0,
+            "sortingOrder": 192
+        },
+        {
+            "itemId": "soap_bar",
+            "x": 0.9800000190734863,
+            "y": -1.7799999713897706,
+            "rotationZ": 7.0,
+            "scaleMultiplier": 0.9599999785423279,
+            "sortingOrder": 146
+        },
+        {
+            "itemId": "towel_mint",
+            "x": -1.850000023841858,
+            "y": -3.549999952316284,
+            "rotationZ": 5.0,
+            "scaleMultiplier": 1.0,
+            "sortingOrder": 189
+        },
+        {
+            "itemId": "bathrobe_pink",
+            "x": 2.25,
+            "y": -1.6799999475479127,
+            "rotationZ": -5.0,
+            "scaleMultiplier": 1.059999942779541,
+            "sortingOrder": 143
+        },
+        {
+            "itemId": "book_open_blue",
+            "x": 1.5199999809265137,
+            "y": -2.319999933242798,
+            "rotationZ": 8.0,
+            "scaleMultiplier": 1.0199999809265137,
+            "sortingOrder": 160
+        },
+        {
+            "itemId": "bathrobe_mint",
+            "x": 2.8499999046325685,
+            "y": -2.549999952316284,
+            "rotationZ": -10.0,
+            "scaleMultiplier": 1.059999942779541,
+            "sortingOrder": 164
+        },
+        {
+            "itemId": "towel_yellow",
+            "x": 1.8799999952316285,
+            "y": -3.1500000953674318,
+            "rotationZ": 6.0,
+            "scaleMultiplier": 1.0399999618530274,
+            "sortingOrder": 180
+        },
+        {
+            "itemId": "hanger_wood",
+            "x": 2.75,
+            "y": -3.450000047683716,
+            "rotationZ": 14.0,
+            "scaleMultiplier": 1.0,
+            "sortingOrder": 188
+        },
+        {
+            "itemId": "bathrobe_blue",
+            "x": 1.0499999523162842,
+            "y": -3.680000066757202,
+            "rotationZ": -7.0,
+            "scaleMultiplier": 1.0399999618530274,
+            "sortingOrder": 192
+        },
+        {
+            "itemId": "towel_peach",
+            "x": 2.1500000953674318,
+            "y": -4.079999923706055,
+            "rotationZ": 9.0,
+            "scaleMultiplier": 1.0199999809265137,
+            "sortingOrder": 203
+        },
+        {
+            "itemId": "slippers_cream",
+            "x": 2.9800000190734865,
+            "y": -4.320000171661377,
+            "rotationZ": -8.0,
+            "scaleMultiplier": 1.0,
+            "sortingOrder": 210
+        },
+        {
+            "itemId": "bathrobe_pink",
+            "x": 1.3799999952316285,
+            "y": -4.420000076293945,
+            "rotationZ": 7.0,
+            "scaleMultiplier": 1.0399999618530274,
+            "sortingOrder": 210
+        },
+        {
+            "itemId": "slippers_cream",
+            "x": -2.680000066757202,
+            "y": -2.4200000762939455,
+            "rotationZ": 8.0,
+            "scaleMultiplier": 1.0199999809265137,
+            "sortingOrder": 161
+        },
+        {
+            "itemId": "soap_pump",
+            "x": -2.8499999046325685,
+            "y": -3.380000114440918,
+            "rotationZ": -5.0,
+            "scaleMultiplier": 0.9800000190734863,
+            "sortingOrder": 186
+        },
+        {
+            "itemId": "hanger_yellow",
+            "x": -2.049999952316284,
+            "y": -4.349999904632568,
+            "rotationZ": 12.0,
+            "scaleMultiplier": 1.0199999809265137,
+            "sortingOrder": 209
+        },
+        {
+            "itemId": "slippers_blue",
+            "x": -0.8500000238418579,
+            "y": -4.480000019073486,
+            "rotationZ": -9.0,
+            "scaleMultiplier": 1.0399999618530274,
+            "sortingOrder": 213
+        },
+        {
+            "itemId": "slippers_lavender",
+            "x": 0.2199999988079071,
+            "y": -4.550000190734863,
+            "rotationZ": 6.0,
+            "scaleMultiplier": 1.0199999809265137,
+            "sortingOrder": 216
+        }
+    ]
+}
