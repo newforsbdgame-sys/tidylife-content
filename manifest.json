@@ -1,0 +1,178 @@
+{
+    "contentVersion": 1,
+    "localizationPath": "localization/localization.json",
+    "categories": [
+        {
+            "categoryId": "cat_bathrobe",
+            "localizationKey": "cat.bathrobe",
+            "accentColorHtml": "#F28FAD",
+            "defaultBoxTargetCount": 4
+        },
+        {
+            "categoryId": "cat_book",
+            "localizationKey": "cat.book",
+            "accentColorHtml": "#EB7361",
+            "defaultBoxTargetCount": 4
+        },
+        {
+            "categoryId": "cat_hanger",
+            "localizationKey": "cat.hanger",
+            "accentColorHtml": "#F2AD3D",
+            "defaultBoxTargetCount": 4
+        },
+        {
+            "categoryId": "cat_slippers",
+            "localizationKey": "cat.slippers",
+            "accentColorHtml": "#3DADF5",
+            "defaultBoxTargetCount": 4
+        },
+        {
+            "categoryId": "cat_soap",
+            "localizationKey": "cat.soap",
+            "accentColorHtml": "#AD85EB",
+            "defaultBoxTargetCount": 4
+        },
+        {
+            "categoryId": "cat_towel",
+            "localizationKey": "cat.towel",
+            "accentColorHtml": "#52C7A3",
+            "defaultBoxTargetCount": 4
+        }
+    ],
+    "items": [
+        {
+            "itemId": "bathrobe_blue",
+            "localizationKey": "item.bathrobe_blue",
+            "categoryId": "cat_bathrobe",
+            "spritePath": "items/bathrobe_blue.png",
+            "defaultScale": 0.36000001430511477
+        },
+        {
+            "itemId": "bathrobe_mint",
+            "localizationKey": "item.bathrobe_mint",
+            "categoryId": "cat_bathrobe",
+            "spritePath": "items/bathrobe_mint.png",
+            "defaultScale": 0.41999998688697817
+        },
+        {
+            "itemId": "bathrobe_pink",
+            "localizationKey": "item.bathrobe_pink",
+            "categoryId": "cat_bathrobe",
+            "spritePath": "items/bathrobe_pink.png",
+            "defaultScale": 0.36000001430511477
+        },
+        {
+            "itemId": "book_coral",
+            "localizationKey": "item.book_coral",
+            "categoryId": "cat_book",
+            "spritePath": "items/book_coral.png",
+            "defaultScale": 0.3199999928474426
+        },
+        {
+            "itemId": "book_notebook",
+            "localizationKey": "item.book_notebook",
+            "categoryId": "cat_book",
+            "spritePath": "items/book_notebook.png",
+            "defaultScale": 0.3199999928474426
+        },
+        {
+            "itemId": "book_open_blue",
+            "localizationKey": "item.book_open_blue",
+            "categoryId": "cat_book",
+            "spritePath": "items/book_open_blue.png",
+            "defaultScale": 0.36000001430511477
+        },
+        {
+            "itemId": "hanger_pink",
+            "localizationKey": "item.hanger_pink",
+            "categoryId": "cat_hanger",
+            "spritePath": "items/hanger_pink.png",
+            "defaultScale": 0.36000001430511477
+        },
+        {
+            "itemId": "hanger_wood",
+            "localizationKey": "item.hanger_wood",
+            "categoryId": "cat_hanger",
+            "spritePath": "items/hanger_wood.png",
+            "defaultScale": 0.3400000035762787
+        },
+        {
+            "itemId": "hanger_yellow",
+            "localizationKey": "item.hanger_yellow",
+            "categoryId": "cat_hanger",
+            "spritePath": "items/hanger_yellow.png",
+            "defaultScale": 0.3400000035762787
+        },
+        {
+            "itemId": "slippers_blue",
+            "localizationKey": "item.slippers_blue",
+            "categoryId": "cat_slippers",
+            "spritePath": "items/slippers_blue.png",
+            "defaultScale": 0.33000001311302187
+        },
+        {
+            "itemId": "slippers_cream",
+            "localizationKey": "item.slippers_cream",
+            "categoryId": "cat_slippers",
+            "spritePath": "items/slippers_cream.png",
+            "defaultScale": 0.33000001311302187
+        },
+        {
+            "itemId": "slippers_lavender",
+            "localizationKey": "item.slippers_lavender",
+            "categoryId": "cat_slippers",
+            "spritePath": "items/slippers_lavender.png",
+            "defaultScale": 0.3400000035762787
+        },
+        {
+            "itemId": "soap_bar",
+            "localizationKey": "item.soap_bar",
+            "categoryId": "cat_soap",
+            "spritePath": "items/soap_bar.png",
+            "defaultScale": 0.28999999165534975
+        },
+        {
+            "itemId": "soap_peach",
+            "localizationKey": "item.soap_peach",
+            "categoryId": "cat_soap",
+            "spritePath": "items/soap_peach.png",
+            "defaultScale": 0.3100000023841858
+        },
+        {
+            "itemId": "soap_pump",
+            "localizationKey": "item.soap_pump",
+            "categoryId": "cat_soap",
+            "spritePath": "items/soap_pump.png",
+            "defaultScale": 0.3100000023841858
+        },
+        {
+            "itemId": "towel_mint",
+            "localizationKey": "item.towel_mint",
+            "categoryId": "cat_towel",
+            "spritePath": "items/towel_mint.png",
+            "defaultScale": 0.3199999928474426
+        },
+        {
+            "itemId": "towel_peach",
+            "localizationKey": "item.towel_peach",
+            "categoryId": "cat_towel",
+            "spritePath": "items/towel_peach.png",
+            "defaultScale": 0.3400000035762787
+        },
+        {
+            "itemId": "towel_yellow",
+            "localizationKey": "item.towel_yellow",
+            "categoryId": "cat_towel",
+            "spritePath": "items/towel_yellow.png",
+            "defaultScale": 0.3499999940395355
+        }
+    ],
+    "levels": [
+        {
+            "levelNumber": 1,
+            "chapterNumber": 1,
+            "levelJsonPath": "levels/level_0001.json",
+            "version": 1
+        }
+    ]
+}
