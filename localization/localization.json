@@ -1042,6 +1042,223 @@
       "en": "Sunscreen",
       "de": "Sonnencreme",
       "es": "Protector Solar"
+    },
+    {
+      "key": "cat.diy",
+      "tr": "Boya & Tamir",
+      "en": "Paint & DIY",
+      "de": "Farbe & DIY",
+      "es": "Pintura y DIY"
+    },
+    {
+      "key": "cat.auto",
+      "tr": "Garaj & Oto",
+      "en": "Garage Gear",
+      "de": "Garage & Auto",
+      "es": "Garaje y Auto"
+    },
+    {
+      "key": "cat.hardware",
+      "tr": "Kilit & Ekipman",
+      "en": "Hardware",
+      "de": "Zubehör",
+      "es": "Ferretería"
+    },
+    {
+      "key": "cat.classroom",
+      "tr": "Sınıf & Sanat",
+      "en": "Classroom & Art",
+      "de": "Schule & Kunst",
+      "es": "Clase y Arte"
+    },
+    {
+      "key": "item.tool_drill",
+      "tr": "Şarjlı Matkap",
+      "en": "Cordless Drill",
+      "de": "Akkuschrauber",
+      "es": "Taladro"
+    },
+    {
+      "key": "item.tool_saw",
+      "tr": "El Testeresi",
+      "en": "Hand Saw",
+      "de": "Handsäge",
+      "es": "Sierra de Mano"
+    },
+    {
+      "key": "item.tool_pliers",
+      "tr": "Pense",
+      "en": "Pliers",
+      "de": "Zange",
+      "es": "Alicates"
+    },
+    {
+      "key": "item.tool_tape",
+      "tr": "Şerit Metre",
+      "en": "Measuring Tape",
+      "de": "Maßband",
+      "es": "Cinta Métrica"
+    },
+    {
+      "key": "item.tool_level",
+      "tr": "Su Terazisi",
+      "en": "Spirit Level",
+      "de": "Wasserwaage",
+      "es": "Nivel de Burbuja"
+    },
+    {
+      "key": "item.tool_toolbox",
+      "tr": "Alet Çantası",
+      "en": "Toolbox",
+      "de": "Werkzeugkasten",
+      "es": "Caja de Herramientas"
+    },
+    {
+      "key": "item.garage_paintcan",
+      "tr": "Boya Kutusu",
+      "en": "Paint Can",
+      "de": "Farbeimer",
+      "es": "Bote de Pintura"
+    },
+    {
+      "key": "item.garage_roller",
+      "tr": "Boya Rulosu",
+      "en": "Paint Roller",
+      "de": "Farbrolle",
+      "es": "Rodillo de Pintura"
+    },
+    {
+      "key": "item.garage_ducttape",
+      "tr": "Tamir Bandı",
+      "en": "Duct Tape",
+      "de": "Klebeband",
+      "es": "Cinta Adhesiva"
+    },
+    {
+      "key": "item.garage_flashlight",
+      "tr": "El Feneri",
+      "en": "Flashlight",
+      "de": "Taschenlampe",
+      "es": "Linterna"
+    },
+    {
+      "key": "item.garage_tire",
+      "tr": "Araba Lastiği",
+      "en": "Car Tire",
+      "de": "Autoreifen",
+      "es": "Neumático"
+    },
+    {
+      "key": "item.garage_oilcan",
+      "tr": "Motor Yağı",
+      "en": "Motor Oil",
+      "de": "Motoröl",
+      "es": "Aceite de Motor"
+    },
+    {
+      "key": "item.garage_gloves",
+      "tr": "İş Eldiveni",
+      "en": "Work Gloves",
+      "de": "Arbeitshandschuhe",
+      "es": "Guantes de Trabajo"
+    },
+    {
+      "key": "item.garage_padlock",
+      "tr": "Asma Kilit",
+      "en": "Padlock",
+      "de": "Vorhängeschloss",
+      "es": "Candado"
+    },
+    {
+      "key": "item.garage_keys",
+      "tr": "Anahtarlık",
+      "en": "Keyring",
+      "de": "Schlüsselbund",
+      "es": "Llavero"
+    },
+    {
+      "key": "item.garage_helmet",
+      "tr": "Baret",
+      "en": "Safety Helmet",
+      "de": "Schutzhelm",
+      "es": "Casco de Seguridad"
+    },
+    {
+      "key": "item.garage_battery",
+      "tr": "Pil",
+      "en": "Battery",
+      "de": "Batterie",
+      "es": "Pila"
+    },
+    {
+      "key": "item.garage_jar",
+      "tr": "Vida Kavanozu",
+      "en": "Bolts Jar",
+      "de": "Schraubenglas",
+      "es": "Frasco de Tornillos"
+    },
+    {
+      "key": "item.school_ruler",
+      "tr": "Ahşap Cetvel",
+      "en": "Wood Ruler",
+      "de": "Holzlineal",
+      "es": "Regla de Madera"
+    },
+    {
+      "key": "item.school_glue",
+      "tr": "Yapıştırıcı",
+      "en": "Glue Stick",
+      "de": "Klebestift",
+      "es": "Pegamento"
+    },
+    {
+      "key": "item.school_eraser",
+      "tr": "Okul Silgisi",
+      "en": "School Eraser",
+      "de": "Radiergummi",
+      "es": "Borrador"
+    },
+    {
+      "key": "item.school_sharpener",
+      "tr": "Kalemtıraş",
+      "en": "Sharpener",
+      "de": "Anspitzer",
+      "es": "Sacapuntas"
+    },
+    {
+      "key": "item.school_palette",
+      "tr": "Boya Paleti",
+      "en": "Paint Palette",
+      "de": "Farbpalette",
+      "es": "Paleta de Pintura"
+    },
+    {
+      "key": "item.school_brush",
+      "tr": "Resim Fırçası",
+      "en": "Paintbrush",
+      "de": "Pinsel",
+      "es": "Pincel"
+    },
+    {
+      "key": "item.school_globe",
+      "tr": "Dünya Küresi",
+      "en": "Desk Globe",
+      "de": "Globus",
+      "es": "Globo Terráqueo"
+    },
+    {
+      "key": "item.school_calc",
+      "tr": "Hesap Makinesi",
+      "en": "Calculator",
+      "de": "Taschenrechner",
+      "es": "Calculadora"
+    },
+    {
+      "key": "item.school_lunchbox",
+      "tr": "Beslenme Kutusu",
+      "en": "Lunchbox",
+      "de": "Brotdose",
+      "es": "Lonchera"
     }
   ]
 }

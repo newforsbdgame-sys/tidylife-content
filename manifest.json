@@ -1,5 +1,5 @@
 {
-  "contentVersion": 7,
+  "contentVersion": 8,
   "localizationPath": "localization/localization.json",
   "categories": [
     {
@@ -156,6 +156,30 @@
       "categoryId": "cat_beach",
       "localizationKey": "cat.beach",
       "accentColorHtml": "#4AB8E8",
+      "defaultBoxTargetCount": 6
+    },
+    {
+      "categoryId": "cat_diy",
+      "localizationKey": "cat.diy",
+      "accentColorHtml": "#E88B63",
+      "defaultBoxTargetCount": 6
+    },
+    {
+      "categoryId": "cat_auto",
+      "localizationKey": "cat.auto",
+      "accentColorHtml": "#D9925B",
+      "defaultBoxTargetCount": 6
+    },
+    {
+      "categoryId": "cat_hardware",
+      "localizationKey": "cat.hardware",
+      "accentColorHtml": "#E6B84C",
+      "defaultBoxTargetCount": 6
+    },
+    {
+      "categoryId": "cat_classroom",
+      "localizationKey": "cat.classroom",
+      "accentColorHtml": "#68B5D9",
       "defaultBoxTargetCount": 6
     }
   ],
@@ -621,6 +645,195 @@
       "categoryId": "cat_beach",
       "spritePath": "items/beach_sunscreen.png",
       "defaultScale": 0.33
+    },
+    {
+      "itemId": "tool_drill",
+      "localizationKey": "item.tool_drill",
+      "categoryId": "cat_tool",
+      "spritePath": "items/tool_drill.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "tool_saw",
+      "localizationKey": "item.tool_saw",
+      "categoryId": "cat_tool",
+      "spritePath": "items/tool_saw.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "tool_pliers",
+      "localizationKey": "item.tool_pliers",
+      "categoryId": "cat_tool",
+      "spritePath": "items/tool_pliers.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "tool_tape",
+      "localizationKey": "item.tool_tape",
+      "categoryId": "cat_diy",
+      "spritePath": "items/tool_tape.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "tool_level",
+      "localizationKey": "item.tool_level",
+      "categoryId": "cat_diy",
+      "spritePath": "items/tool_level.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "tool_toolbox",
+      "localizationKey": "item.tool_toolbox",
+      "categoryId": "cat_diy",
+      "spritePath": "items/tool_toolbox.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "garage_paintcan",
+      "localizationKey": "item.garage_paintcan",
+      "categoryId": "cat_diy",
+      "spritePath": "items/garage_paintcan.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "garage_roller",
+      "localizationKey": "item.garage_roller",
+      "categoryId": "cat_diy",
+      "spritePath": "items/garage_roller.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "garage_ducttape",
+      "localizationKey": "item.garage_ducttape",
+      "categoryId": "cat_diy",
+      "spritePath": "items/garage_ducttape.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "garage_tire",
+      "localizationKey": "item.garage_tire",
+      "categoryId": "cat_auto",
+      "spritePath": "items/garage_tire.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "garage_oilcan",
+      "localizationKey": "item.garage_oilcan",
+      "categoryId": "cat_auto",
+      "spritePath": "items/garage_oilcan.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "garage_gloves",
+      "localizationKey": "item.garage_gloves",
+      "categoryId": "cat_auto",
+      "spritePath": "items/garage_gloves.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "garage_helmet",
+      "localizationKey": "item.garage_helmet",
+      "categoryId": "cat_auto",
+      "spritePath": "items/garage_helmet.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "garage_jar",
+      "localizationKey": "item.garage_jar",
+      "categoryId": "cat_auto",
+      "spritePath": "items/garage_jar.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "garage_flashlight",
+      "localizationKey": "item.garage_flashlight",
+      "categoryId": "cat_hardware",
+      "spritePath": "items/garage_flashlight.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "garage_padlock",
+      "localizationKey": "item.garage_padlock",
+      "categoryId": "cat_hardware",
+      "spritePath": "items/garage_padlock.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "garage_keys",
+      "localizationKey": "item.garage_keys",
+      "categoryId": "cat_hardware",
+      "spritePath": "items/garage_keys.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "garage_battery",
+      "localizationKey": "item.garage_battery",
+      "categoryId": "cat_hardware",
+      "spritePath": "items/garage_battery.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "school_ruler",
+      "localizationKey": "item.school_ruler",
+      "categoryId": "cat_stationery",
+      "spritePath": "items/school_ruler.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "school_glue",
+      "localizationKey": "item.school_glue",
+      "categoryId": "cat_stationery",
+      "spritePath": "items/school_glue.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "school_eraser",
+      "localizationKey": "item.school_eraser",
+      "categoryId": "cat_stationery",
+      "spritePath": "items/school_eraser.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "school_sharpener",
+      "localizationKey": "item.school_sharpener",
+      "categoryId": "cat_stationery",
+      "spritePath": "items/school_sharpener.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "school_palette",
+      "localizationKey": "item.school_palette",
+      "categoryId": "cat_classroom",
+      "spritePath": "items/school_palette.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "school_brush",
+      "localizationKey": "item.school_brush",
+      "categoryId": "cat_classroom",
+      "spritePath": "items/school_brush.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "school_globe",
+      "localizationKey": "item.school_globe",
+      "categoryId": "cat_classroom",
+      "spritePath": "items/school_globe.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "school_calc",
+      "localizationKey": "item.school_calc",
+      "categoryId": "cat_classroom",
+      "spritePath": "items/school_calc.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "school_lunchbox",
+      "localizationKey": "item.school_lunchbox",
+      "categoryId": "cat_classroom",
+      "spritePath": "items/school_lunchbox.png",
+      "defaultScale": 0.35
     }
   ],
   "levels": [
