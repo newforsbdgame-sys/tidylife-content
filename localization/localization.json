@@ -326,7 +326,7 @@
       "key": "cat.stationery",
       "tr": "Kırtasiye",
       "en": "Stationery",
-      "de": "Schreibwaren",
+      "de": "Schulbedarf",
       "es": "Papelería"
     },
     {
@@ -825,6 +825,223 @@
       "en": "Lilac Bag",
       "de": "Lila Tasche",
       "es": "Bolso Lila"
+    },
+    {
+      "key": "cat.toy",
+      "tr": "Oyuncaklar",
+      "en": "Toys",
+      "de": "Spielzeug",
+      "es": "Juguetes"
+    },
+    {
+      "key": "cat.makeup",
+      "tr": "Makyaj",
+      "en": "Makeup",
+      "de": "Make-up",
+      "es": "Maquillaje"
+    },
+    {
+      "key": "cat.flower",
+      "tr": "Çiçekler",
+      "en": "Flowers",
+      "de": "Blumen",
+      "es": "Flores"
+    },
+    {
+      "key": "cat.tool",
+      "tr": "Aletler",
+      "en": "Tools",
+      "de": "Werkzeug",
+      "es": "Herramientas"
+    },
+    {
+      "key": "cat.garden",
+      "tr": "Bahçe",
+      "en": "Garden",
+      "de": "Garten",
+      "es": "Jardín"
+    },
+    {
+      "key": "cat.fitness",
+      "tr": "Spor & Pilates",
+      "en": "Fitness",
+      "de": "Fitness",
+      "es": "Fitness"
+    },
+    {
+      "key": "cat.beach",
+      "tr": "Plaj & Tatil",
+      "en": "Beach",
+      "de": "Strand",
+      "es": "Playa"
+    },
+    {
+      "key": "item.toy_teddy",
+      "tr": "Peluş Ayıcık",
+      "en": "Teddy Bear",
+      "de": "Teddybär",
+      "es": "Osito de Peluche"
+    },
+    {
+      "key": "item.toy_car",
+      "tr": "Oyuncak Araba",
+      "en": "Toy Car",
+      "de": "Spielzeugauto",
+      "es": "Coche de Juguete"
+    },
+    {
+      "key": "item.toy_blocks",
+      "tr": "Renkli Küpler",
+      "en": "Toy Blocks",
+      "de": "Bauklötze",
+      "es": "Bloques de Colores"
+    },
+    {
+      "key": "item.makeup_lipstick",
+      "tr": "Pastel Ruj",
+      "en": "Pastel Lipstick",
+      "de": "Pastell-Lippenstift",
+      "es": "Labial Pastel"
+    },
+    {
+      "key": "item.makeup_palette",
+      "tr": "Far Paleti",
+      "en": "Eyeshadow Palette",
+      "de": "Lidschattenpalette",
+      "es": "Paleta de Sombras"
+    },
+    {
+      "key": "item.makeup_brush",
+      "tr": "Allık Fırçası",
+      "en": "Blush Brush",
+      "de": "Rouge-Pinsel",
+      "es": "Brocha de Rubor"
+    },
+    {
+      "key": "item.flower_tulip",
+      "tr": "Lale Buketi",
+      "en": "Tulip Bouquet",
+      "de": "Tulpenstrauß",
+      "es": "Ramo de Tulipanes"
+    },
+    {
+      "key": "item.flower_daisy",
+      "tr": "Papatya Demeti",
+      "en": "Daisy Bunch",
+      "de": "Gänseblümchen",
+      "es": "Ramo de Margaritas"
+    },
+    {
+      "key": "item.flower_rose",
+      "tr": "Vazoda Gül",
+      "en": "Rose Vase",
+      "de": "Rosen-Vase",
+      "es": "Rosa en Jarrón"
+    },
+    {
+      "key": "item.tool_hammer",
+      "tr": "Pastel Çekiç",
+      "en": "Claw Hammer",
+      "de": "Hammer",
+      "es": "Martillo"
+    },
+    {
+      "key": "item.tool_wrench",
+      "tr": "İngiliz Anahtarı",
+      "en": "Wrench",
+      "de": "Schraubenschlüssel",
+      "es": "Llave Inglesa"
+    },
+    {
+      "key": "item.tool_screwdriver",
+      "tr": "Tornavida",
+      "en": "Screwdriver",
+      "de": "Schraubendreher",
+      "es": "Destornillador"
+    },
+    {
+      "key": "item.garden_can",
+      "tr": "Sulama Kabı",
+      "en": "Watering Can",
+      "de": "Gießkanne",
+      "es": "Regadera"
+    },
+    {
+      "key": "item.garden_trowel",
+      "tr": "Bahçe Küreği",
+      "en": "Garden Trowel",
+      "de": "Gartenschaufel",
+      "es": "Pala de Jardín"
+    },
+    {
+      "key": "item.garden_gloves",
+      "tr": "Bahçe Eldiveni",
+      "en": "Garden Gloves",
+      "de": "Gartenhandschuhe",
+      "es": "Guantes de Jardín"
+    },
+    {
+      "key": "item.stat_crayons",
+      "tr": "Boya Kalemleri",
+      "en": "Crayon Box",
+      "de": "Wachsmalstifte",
+      "es": "Caja de Crayones"
+    },
+    {
+      "key": "item.stat_scissors",
+      "tr": "Pastel Makas",
+      "en": "Craft Scissors",
+      "de": "Bastelschere",
+      "es": "Tijeras"
+    },
+    {
+      "key": "item.stat_backpack",
+      "tr": "Okul Çantası",
+      "en": "School Backpack",
+      "de": "Schulrucksack",
+      "es": "Mochila Escolar"
+    },
+    {
+      "key": "item.fit_yogamat",
+      "tr": "Yoga Matı",
+      "en": "Yoga Mat",
+      "de": "Yogamatte",
+      "es": "Esterilla de Yoga"
+    },
+    {
+      "key": "item.fit_ball",
+      "tr": "Pilates Topu",
+      "en": "Pilates Ball",
+      "de": "Pilatesball",
+      "es": "Pelota de Pilates"
+    },
+    {
+      "key": "item.fit_sneaker",
+      "tr": "Spor Ayakkabı",
+      "en": "Running Sneaker",
+      "de": "Turnschuh",
+      "es": "Zapatilla Deportiva"
+    },
+    {
+      "key": "item.beach_ball",
+      "tr": "Plaj Topu",
+      "en": "Beach Ball",
+      "de": "Strandball",
+      "es": "Pelota de Playa"
+    },
+    {
+      "key": "item.beach_snorkel",
+      "tr": "Şnorkel Gözlük",
+      "en": "Snorkel Mask",
+      "de": "Schnorchelmaske",
+      "es": "Máscara de Snorkel"
+    },
+    {
+      "key": "item.beach_sunscreen",
+      "tr": "Güneş Kremi",
+      "en": "Sunscreen",
+      "de": "Sonnencreme",
+      "es": "Protector Solar"
     }
   ]
 }

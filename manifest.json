@@ -1,5 +1,5 @@
 {
-  "contentVersion": 6,
+  "contentVersion": 7,
   "localizationPath": "localization/localization.json",
   "categories": [
     {
@@ -108,6 +108,54 @@
       "categoryId": "cat_handbag",
       "localizationKey": "cat.handbag",
       "accentColorHtml": "#E88496",
+      "defaultBoxTargetCount": 6
+    },
+    {
+      "categoryId": "cat_toy",
+      "localizationKey": "cat.toy",
+      "accentColorHtml": "#F29C6B",
+      "defaultBoxTargetCount": 6
+    },
+    {
+      "categoryId": "cat_makeup",
+      "localizationKey": "cat.makeup",
+      "accentColorHtml": "#F07AA8",
+      "defaultBoxTargetCount": 6
+    },
+    {
+      "categoryId": "cat_flower",
+      "localizationKey": "cat.flower",
+      "accentColorHtml": "#E8759C",
+      "defaultBoxTargetCount": 6
+    },
+    {
+      "categoryId": "cat_tool",
+      "localizationKey": "cat.tool",
+      "accentColorHtml": "#6D97C2",
+      "defaultBoxTargetCount": 6
+    },
+    {
+      "categoryId": "cat_garden",
+      "localizationKey": "cat.garden",
+      "accentColorHtml": "#5DBE7E",
+      "defaultBoxTargetCount": 6
+    },
+    {
+      "categoryId": "cat_stationery",
+      "localizationKey": "cat.stationery",
+      "accentColorHtml": "#6FA2F0",
+      "defaultBoxTargetCount": 6
+    },
+    {
+      "categoryId": "cat_fitness",
+      "localizationKey": "cat.fitness",
+      "accentColorHtml": "#8E7CE8",
+      "defaultBoxTargetCount": 6
+    },
+    {
+      "categoryId": "cat_beach",
+      "localizationKey": "cat.beach",
+      "accentColorHtml": "#4AB8E8",
       "defaultBoxTargetCount": 6
     }
   ],
@@ -405,6 +453,174 @@
       "categoryId": "cat_handbag",
       "spritePath": "items/bag_lilac.png",
       "defaultScale": 0.32
+    },
+    {
+      "itemId": "toy_teddy",
+      "localizationKey": "item.toy_teddy",
+      "categoryId": "cat_toy",
+      "spritePath": "items/toy_teddy.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "toy_car",
+      "localizationKey": "item.toy_car",
+      "categoryId": "cat_toy",
+      "spritePath": "items/toy_car.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "toy_blocks",
+      "localizationKey": "item.toy_blocks",
+      "categoryId": "cat_toy",
+      "spritePath": "items/toy_blocks.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "makeup_lipstick",
+      "localizationKey": "item.makeup_lipstick",
+      "categoryId": "cat_makeup",
+      "spritePath": "items/makeup_lipstick.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "makeup_palette",
+      "localizationKey": "item.makeup_palette",
+      "categoryId": "cat_makeup",
+      "spritePath": "items/makeup_palette.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "makeup_brush",
+      "localizationKey": "item.makeup_brush",
+      "categoryId": "cat_makeup",
+      "spritePath": "items/makeup_brush.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "flower_tulip",
+      "localizationKey": "item.flower_tulip",
+      "categoryId": "cat_flower",
+      "spritePath": "items/flower_tulip.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "flower_daisy",
+      "localizationKey": "item.flower_daisy",
+      "categoryId": "cat_flower",
+      "spritePath": "items/flower_daisy.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "flower_rose",
+      "localizationKey": "item.flower_rose",
+      "categoryId": "cat_flower",
+      "spritePath": "items/flower_rose.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "tool_hammer",
+      "localizationKey": "item.tool_hammer",
+      "categoryId": "cat_tool",
+      "spritePath": "items/tool_hammer.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "tool_wrench",
+      "localizationKey": "item.tool_wrench",
+      "categoryId": "cat_tool",
+      "spritePath": "items/tool_wrench.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "tool_screwdriver",
+      "localizationKey": "item.tool_screwdriver",
+      "categoryId": "cat_tool",
+      "spritePath": "items/tool_screwdriver.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "garden_can",
+      "localizationKey": "item.garden_can",
+      "categoryId": "cat_garden",
+      "spritePath": "items/garden_can.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "garden_trowel",
+      "localizationKey": "item.garden_trowel",
+      "categoryId": "cat_garden",
+      "spritePath": "items/garden_trowel.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "garden_gloves",
+      "localizationKey": "item.garden_gloves",
+      "categoryId": "cat_garden",
+      "spritePath": "items/garden_gloves.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "stat_crayons",
+      "localizationKey": "item.stat_crayons",
+      "categoryId": "cat_stationery",
+      "spritePath": "items/stat_crayons.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "stat_scissors",
+      "localizationKey": "item.stat_scissors",
+      "categoryId": "cat_stationery",
+      "spritePath": "items/stat_scissors.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "stat_backpack",
+      "localizationKey": "item.stat_backpack",
+      "categoryId": "cat_stationery",
+      "spritePath": "items/stat_backpack.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "fit_yogamat",
+      "localizationKey": "item.fit_yogamat",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_yogamat.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "fit_ball",
+      "localizationKey": "item.fit_ball",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_ball.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "fit_sneaker",
+      "localizationKey": "item.fit_sneaker",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_sneaker.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "beach_ball",
+      "localizationKey": "item.beach_ball",
+      "categoryId": "cat_beach",
+      "spritePath": "items/beach_ball.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "beach_snorkel",
+      "localizationKey": "item.beach_snorkel",
+      "categoryId": "cat_beach",
+      "spritePath": "items/beach_snorkel.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "beach_sunscreen",
+      "localizationKey": "item.beach_sunscreen",
+      "categoryId": "cat_beach",
+      "spritePath": "items/beach_sunscreen.png",
+      "defaultScale": 0.33
     }
   ],
   "levels": [
