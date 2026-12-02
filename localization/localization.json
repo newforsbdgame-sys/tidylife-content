@@ -1259,6 +1259,636 @@
       "en": "Lunchbox",
       "de": "Brotdose",
       "es": "Lonchera"
+    },
+    {
+      "key": "item.toy_teddy_pink",
+      "tr": "Pembe Ayıcık",
+      "en": "Pink Teddy Bear",
+      "de": "Rosa Teddybär",
+      "es": "Osito Rosa"
+    },
+    {
+      "key": "item.toy_teddy_blue",
+      "tr": "Mavi Ayıcık",
+      "en": "Blue Teddy Bear",
+      "de": "Blauer Teddybär",
+      "es": "Osito Azul"
+    },
+    {
+      "key": "item.toy_car_mint",
+      "tr": "Mint Oyuncak Araba",
+      "en": "Mint Toy Car",
+      "de": "Minz-Spielzeugauto",
+      "es": "Coche Menta"
+    },
+    {
+      "key": "item.toy_car_yellow",
+      "tr": "Sarı Oyuncak Araba",
+      "en": "Yellow Toy Car",
+      "de": "Gelbes Spielzeugauto",
+      "es": "Coche Amarillo"
+    },
+    {
+      "key": "item.toy_blocks_lilac",
+      "tr": "Pastel Küpler",
+      "en": "Pastel Blocks",
+      "de": "Pastell-Bauklötze",
+      "es": "Bloques Pastel"
+    },
+    {
+      "key": "item.pillow_mint",
+      "tr": "Mint Yastık",
+      "en": "Mint Pillow",
+      "de": "Minz-Kissen",
+      "es": "Almohada Menta"
+    },
+    {
+      "key": "item.mug_lilac",
+      "tr": "Lila Kupa",
+      "en": "Lilac Mug",
+      "de": "Flieder-Tasse",
+      "es": "Taza Lila"
+    },
+    {
+      "key": "item.mug_yellow",
+      "tr": "Sarı Kupa",
+      "en": "Yellow Mug",
+      "de": "Gelbe Tasse",
+      "es": "Taza Amarilla"
+    },
+    {
+      "key": "item.candle_rose",
+      "tr": "Gül Mumu",
+      "en": "Rose Candle",
+      "de": "Rosenkerze",
+      "es": "Vela de Rosa"
+    },
+    {
+      "key": "item.candle_mint",
+      "tr": "Nane Mumu",
+      "en": "Mint Candle",
+      "de": "Minzkerze",
+      "es": "Vela de Menta"
+    },
+    {
+      "key": "item.book_mint",
+      "tr": "Mint Kitap",
+      "en": "Mint Book",
+      "de": "Minz-Buch",
+      "es": "Libro Menta"
+    },
+    {
+      "key": "item.book_lavender",
+      "tr": "Lila Kitap",
+      "en": "Lavender Book",
+      "de": "Lavendel-Buch",
+      "es": "Libro Lavanda"
+    },
+    {
+      "key": "item.pillow_lavender",
+      "tr": "Lila Yastık",
+      "en": "Lavender Pillow",
+      "de": "Lavendel-Kissen",
+      "es": "Almohada Lavanda"
+    },
+    {
+      "key": "item.plant_pink",
+      "tr": "Pembe Saksı",
+      "en": "Pink Pot Plant",
+      "de": "Rosa Blumentopf",
+      "es": "Maceta Rosa"
+    },
+    {
+      "key": "item.plant_sky",
+      "tr": "Mavi Saksı",
+      "en": "Sky Pot Plant",
+      "de": "Blauer Blumentopf",
+      "es": "Maceta Azul"
+    },
+    {
+      "key": "item.camera_mint",
+      "tr": "Mint Kamera",
+      "en": "Mint Camera",
+      "de": "Minz-Kamera",
+      "es": "Cámara Menta"
+    },
+    {
+      "key": "item.garden_can_pink",
+      "tr": "Pembe Sulama Kabı",
+      "en": "Pink Watering Can",
+      "de": "Rosa Gießkanne",
+      "es": "Regadera Rosa"
+    },
+    {
+      "key": "item.garden_can_yellow",
+      "tr": "Sarı Sulama Kabı",
+      "en": "Yellow Watering Can",
+      "de": "Gelbe Gießkanne",
+      "es": "Regadera Amarilla"
+    },
+    {
+      "key": "item.garden_can_sky",
+      "tr": "Mavi Sulama Kabı",
+      "en": "Blue Watering Can",
+      "de": "Blaue Gießkanne",
+      "es": "Regadera Azul"
+    },
+    {
+      "key": "item.garden_trowel_mint",
+      "tr": "Mint Bahçe Küreği",
+      "en": "Mint Trowel",
+      "de": "Minz-Schaufel",
+      "es": "Pala Menta"
+    },
+    {
+      "key": "item.garden_trowel_pink",
+      "tr": "Pembe Bahçe Küreği",
+      "en": "Pink Trowel",
+      "de": "Rosa Schaufel",
+      "es": "Pala Rosa"
+    },
+    {
+      "key": "item.garden_gloves_mint",
+      "tr": "Mint Bahçe Eldiveni",
+      "en": "Mint Garden Gloves",
+      "de": "Minz-Gartenhandschuhe",
+      "es": "Guantes Menta"
+    },
+    {
+      "key": "item.garden_gloves_lilac",
+      "tr": "Lila Bahçe Eldiveni",
+      "en": "Lilac Garden Gloves",
+      "de": "Flieder-Gartenhandschuhe",
+      "es": "Guantes Lila"
+    },
+    {
+      "key": "item.flower_tulip_lilac",
+      "tr": "Lila Lale Buketi",
+      "en": "Lilac Tulips",
+      "de": "Flieder-Tulpen",
+      "es": "Tulipanes Lila"
+    },
+    {
+      "key": "item.flower_tulip_coral",
+      "tr": "Mercan Lale Buketi",
+      "en": "Coral Tulips",
+      "de": "Korallen-Tulpen",
+      "es": "Tulipanes Coral"
+    },
+    {
+      "key": "item.flower_daisy_pink",
+      "tr": "Pembe Papatya",
+      "en": "Pink Daisies",
+      "de": "Rosa Gänseblümchen",
+      "es": "Margaritas Rosa"
+    },
+    {
+      "key": "item.flower_rose_yellow",
+      "tr": "Sarı Gül Vazosu",
+      "en": "Yellow Rose Vase",
+      "de": "Gelbe Rosenvase",
+      "es": "Rosa Amarilla"
+    },
+    {
+      "key": "item.flower_rose_lilac",
+      "tr": "Lila Gül Vazosu",
+      "en": "Lilac Rose Vase",
+      "de": "Flieder-Rosenvase",
+      "es": "Rosa Lila"
+    },
+    {
+      "key": "item.tool_hammer_mint",
+      "tr": "Mint Çekiç",
+      "en": "Mint Hammer",
+      "de": "Minz-Hammer",
+      "es": "Martillo Menta"
+    },
+    {
+      "key": "item.tool_wrench_coral",
+      "tr": "Mercan Anahtar",
+      "en": "Coral Wrench",
+      "de": "Korallen-Schlüssel",
+      "es": "Llave Coral"
+    },
+    {
+      "key": "item.tool_screwdriver_sky",
+      "tr": "Mavi Tornavida",
+      "en": "Blue Screwdriver",
+      "de": "Blauer Schraubendreher",
+      "es": "Destornillador Azul"
+    },
+    {
+      "key": "item.tool_drill_coral",
+      "tr": "Mercan Matkap",
+      "en": "Coral Drill",
+      "de": "Korallen-Bohrer",
+      "es": "Taladro Coral"
+    },
+    {
+      "key": "item.tool_toolbox_sky",
+      "tr": "Mavi Alet Çantası",
+      "en": "Blue Toolbox",
+      "de": "Blauer Werkzeugkasten",
+      "es": "Caja Azul"
+    },
+    {
+      "key": "item.garage_paintcan_pink",
+      "tr": "Pembe Boya Kutusu",
+      "en": "Pink Paint Can",
+      "de": "Rosa Farbeimer",
+      "es": "Pintura Rosa"
+    },
+    {
+      "key": "item.stat_backpack_pink",
+      "tr": "Pembe Okul Çantası",
+      "en": "Pink Backpack",
+      "de": "Rosa Rucksack",
+      "es": "Mochila Rosa"
+    },
+    {
+      "key": "item.stat_backpack_mint",
+      "tr": "Mint Okul Çantası",
+      "en": "Mint Backpack",
+      "de": "Minz-Rucksack",
+      "es": "Mochila Menta"
+    },
+    {
+      "key": "item.stat_backpack_yellow",
+      "tr": "Sarı Okul Çantası",
+      "en": "Yellow Backpack",
+      "de": "Gelber Rucksack",
+      "es": "Mochila Amarilla"
+    },
+    {
+      "key": "item.stat_scissors_sky",
+      "tr": "Mavi Makas",
+      "en": "Blue Scissors",
+      "de": "Blaue Schere",
+      "es": "Tijeras Azules"
+    },
+    {
+      "key": "item.stat_scissors_mint",
+      "tr": "Mint Makas",
+      "en": "Mint Scissors",
+      "de": "Minz-Schere",
+      "es": "Tijeras Menta"
+    },
+    {
+      "key": "item.stat_crayons_sky",
+      "tr": "Mavi Boya Kutusu",
+      "en": "Blue Crayon Box",
+      "de": "Blaue Stiftebox",
+      "es": "Crayones Azul"
+    },
+    {
+      "key": "item.pcase_pink",
+      "tr": "Pembe Kalemlik",
+      "en": "Pink Pencil Case",
+      "de": "Rosa Mäppchen",
+      "es": "Estuche Rosa"
+    },
+    {
+      "key": "item.pcase_mint",
+      "tr": "Mint Kalemlik",
+      "en": "Mint Pencil Case",
+      "de": "Minz-Mäppchen",
+      "es": "Estuche Menta"
+    },
+    {
+      "key": "item.school_lunchbox_pink",
+      "tr": "Pembe Beslenme Kutusu",
+      "en": "Pink Lunchbox",
+      "de": "Rosa Brotdose",
+      "es": "Lonchera Rosa"
+    },
+    {
+      "key": "item.fit_sneaker_sky",
+      "tr": "Mavi Spor Ayakkabı",
+      "en": "Blue Sneaker",
+      "de": "Blauer Turnschuh",
+      "es": "Zapatilla Azul"
+    },
+    {
+      "key": "item.fit_sneaker_mint",
+      "tr": "Mint Spor Ayakkabı",
+      "en": "Mint Sneaker",
+      "de": "Minz-Turnschuh",
+      "es": "Zapatilla Menta"
+    },
+    {
+      "key": "item.fit_sneaker_lilac",
+      "tr": "Lila Spor Ayakkabı",
+      "en": "Lilac Sneaker",
+      "de": "Flieder-Turnschuh",
+      "es": "Zapatilla Lila"
+    },
+    {
+      "key": "item.bottle_mint",
+      "tr": "Mint Matara",
+      "en": "Mint Water Bottle",
+      "de": "Minz-Flasche",
+      "es": "Botella Menta"
+    },
+    {
+      "key": "item.bottle_lilac",
+      "tr": "Lila Matara",
+      "en": "Lilac Water Bottle",
+      "de": "Flieder-Flasche",
+      "es": "Botella Lila"
+    },
+    {
+      "key": "item.bottle_yellow",
+      "tr": "Sarı Matara",
+      "en": "Yellow Water Bottle",
+      "de": "Gelbe Flasche",
+      "es": "Botella Amarilla"
+    },
+    {
+      "key": "item.towel_lilac",
+      "tr": "Lila Havlu",
+      "en": "Lilac Towel",
+      "de": "Flieder-Handtuch",
+      "es": "Toalla Lila"
+    },
+    {
+      "key": "item.towel_sky",
+      "tr": "Mavi Havlu",
+      "en": "Sky Towel",
+      "de": "Blaues Handtuch",
+      "es": "Toalla Azul"
+    },
+    {
+      "key": "item.soap_mint",
+      "tr": "Nane Sabun",
+      "en": "Mint Soap Bar",
+      "de": "Minz-Seife",
+      "es": "Jabón Menta"
+    },
+    {
+      "key": "item.soap_rose",
+      "tr": "Gül Sıvı Sabun",
+      "en": "Rose Soap Pump",
+      "de": "Rosen-Seife",
+      "es": "Jabón de Rosa"
+    },
+    {
+      "key": "item.slippers_pink",
+      "tr": "Pembe Terlik",
+      "en": "Pink Slippers",
+      "de": "Rosa Hausschuhe",
+      "es": "Pantuflas Rosa"
+    },
+    {
+      "key": "item.slippers_mint",
+      "tr": "Mint Terlik",
+      "en": "Mint Slippers",
+      "de": "Minz-Hausschuhe",
+      "es": "Pantuflas Menta"
+    },
+    {
+      "key": "item.bag_mint",
+      "tr": "Mint Çanta",
+      "en": "Mint Handbag",
+      "de": "Minz-Handtasche",
+      "es": "Bolso Menta"
+    },
+    {
+      "key": "item.bag_sky",
+      "tr": "Mavi Çanta",
+      "en": "Sky Handbag",
+      "de": "Blaue Handtasche",
+      "es": "Bolso Azul"
+    },
+    {
+      "key": "item.bag_yellow",
+      "tr": "Sarı Çanta",
+      "en": "Yellow Handbag",
+      "de": "Gelbe Handtasche",
+      "es": "Bolso Amarillo"
+    },
+    {
+      "key": "item.makeup_lipstick_berry",
+      "tr": "Böğürtlen Ruj",
+      "en": "Berry Lipstick",
+      "de": "Beeren-Lippenstift",
+      "es": "Labial Mora"
+    },
+    {
+      "key": "item.makeup_lipstick_peach",
+      "tr": "Şeftali Ruj",
+      "en": "Peach Lipstick",
+      "de": "Pfirsich-Lippenstift",
+      "es": "Labial Durazno"
+    },
+    {
+      "key": "item.makeup_palette_lilac",
+      "tr": "Lila Far Paleti",
+      "en": "Lilac Eyeshadow",
+      "de": "Flieder-Palette",
+      "es": "Paleta Lila"
+    },
+    {
+      "key": "item.makeup_palette_mint",
+      "tr": "Mint Far Paleti",
+      "en": "Mint Eyeshadow",
+      "de": "Minz-Palette",
+      "es": "Paleta Menta"
+    },
+    {
+      "key": "item.makeup_brush_pink",
+      "tr": "Pembe Allık Fırçası",
+      "en": "Pink Blush Brush",
+      "de": "Rosa Pinsel",
+      "es": "Brocha Rosa"
+    },
+    {
+      "key": "item.makeup_brush_mint",
+      "tr": "Mint Allık Fırçası",
+      "en": "Mint Blush Brush",
+      "de": "Minz-Pinsel",
+      "es": "Brocha Menta"
+    },
+    {
+      "key": "item.perfume_lilac",
+      "tr": "Lila Parfüm",
+      "en": "Lilac Perfume",
+      "de": "Flieder-Parfüm",
+      "es": "Perfume Lila"
+    },
+    {
+      "key": "item.perfume_mint",
+      "tr": "Mint Parfüm",
+      "en": "Mint Perfume",
+      "de": "Minz-Parfüm",
+      "es": "Perfume Menta"
+    },
+    {
+      "key": "item.hat_pink",
+      "tr": "Pembe Yaz Şapkası",
+      "en": "Pink Sun Hat",
+      "de": "Rosa Sommerhut",
+      "es": "Sombrero Rosa"
+    },
+    {
+      "key": "item.fit_yogamat_mint",
+      "tr": "Mint Yoga Matı",
+      "en": "Mint Yoga Mat",
+      "de": "Minz-Yogamatte",
+      "es": "Esterilla Menta"
+    },
+    {
+      "key": "item.fit_yogamat_pink",
+      "tr": "Pembe Yoga Matı",
+      "en": "Pink Yoga Mat",
+      "de": "Rosa Yogamatte",
+      "es": "Esterilla Rosa"
+    },
+    {
+      "key": "item.fit_yogamat_sky",
+      "tr": "Mavi Yoga Matı",
+      "en": "Sky Yoga Mat",
+      "de": "Blaue Yogamatte",
+      "es": "Esterilla Azul"
+    },
+    {
+      "key": "item.fit_yogamat_peach",
+      "tr": "Şeftali Yoga Matı",
+      "en": "Peach Yoga Mat",
+      "de": "Pfirsich-Matte",
+      "es": "Esterilla Durazno"
+    },
+    {
+      "key": "item.fit_ball_pink",
+      "tr": "Pembe Pilates Topu",
+      "en": "Pink Pilates Ball",
+      "de": "Rosa Pilatesball",
+      "es": "Pelota Rosa"
+    },
+    {
+      "key": "item.fit_ball_lilac",
+      "tr": "Lila Pilates Topu",
+      "en": "Lilac Pilates Ball",
+      "de": "Flieder-Ball",
+      "es": "Pelota Lila"
+    },
+    {
+      "key": "item.fit_ball_sky",
+      "tr": "Mavi Pilates Topu",
+      "en": "Sky Pilates Ball",
+      "de": "Blauer Pilatesball",
+      "es": "Pelota Azul"
+    },
+    {
+      "key": "item.fit_ball_peach",
+      "tr": "Şeftali Pilates Topu",
+      "en": "Peach Pilates Ball",
+      "de": "Pfirsich-Ball",
+      "es": "Pelota Durazno"
+    },
+    {
+      "key": "item.dumbbell_pink",
+      "tr": "Pembe Dambıl",
+      "en": "Pink Dumbbell",
+      "de": "Rosa Hantel",
+      "es": "Mancuerna Rosa"
+    },
+    {
+      "key": "item.dumbbell_sky",
+      "tr": "Mavi Dambıl",
+      "en": "Sky Dumbbell",
+      "de": "Blaue Hantel",
+      "es": "Mancuerna Azul"
+    },
+    {
+      "key": "item.dumbbell_yellow",
+      "tr": "Sarı Dambıl",
+      "en": "Yellow Dumbbell",
+      "de": "Gelbe Hantel",
+      "es": "Mancuerna Amarilla"
+    },
+    {
+      "key": "item.fit_sneaker_peach",
+      "tr": "Şeftali Spor Ayakkabı",
+      "en": "Peach Sneaker",
+      "de": "Pfirsich-Turnschuh",
+      "es": "Zapatilla Durazno"
+    },
+    {
+      "key": "item.beach_ball_pastel",
+      "tr": "Pastel Plaj Topu",
+      "en": "Pastel Beach Ball",
+      "de": "Pastell-Strandball",
+      "es": "Pelota Pastel"
+    },
+    {
+      "key": "item.beach_ball_mint",
+      "tr": "Mint Plaj Topu",
+      "en": "Mint Beach Ball",
+      "de": "Minz-Strandball",
+      "es": "Pelota Menta"
+    },
+    {
+      "key": "item.beach_ball_lilac",
+      "tr": "Lila Plaj Topu",
+      "en": "Lilac Beach Ball",
+      "de": "Flieder-Strandball",
+      "es": "Pelota Lila"
+    },
+    {
+      "key": "item.beach_snorkel_coral",
+      "tr": "Mercan Şnorkel",
+      "en": "Coral Snorkel",
+      "de": "Korallen-Schnorchel",
+      "es": "Snorkel Coral"
+    },
+    {
+      "key": "item.beach_snorkel_mint",
+      "tr": "Mint Şnorkel",
+      "en": "Mint Snorkel",
+      "de": "Minz-Schnorchel",
+      "es": "Snorkel Menta"
+    },
+    {
+      "key": "item.beach_snorkel_lilac",
+      "tr": "Lila Şnorkel",
+      "en": "Lilac Snorkel",
+      "de": "Flieder-Schnorchel",
+      "es": "Snorkel Lila"
+    },
+    {
+      "key": "item.beach_sunscreen_pink",
+      "tr": "Pembe Güneş Kremi",
+      "en": "Pink Sunscreen",
+      "de": "Rosa Sonnencreme",
+      "es": "Protector Rosa"
+    },
+    {
+      "key": "item.beach_sunscreen_mint",
+      "tr": "Mint Güneş Kremi",
+      "en": "Mint Sunscreen",
+      "de": "Minz-Sonnencreme",
+      "es": "Protector Menta"
+    },
+    {
+      "key": "item.beach_sunscreen_sky",
+      "tr": "Mavi Güneş Kremi",
+      "en": "Blue Sunscreen",
+      "de": "Blaue Sonnencreme",
+      "es": "Protector Azul"
+    },
+    {
+      "key": "item.hat_sky",
+      "tr": "Mavi Yaz Şapkası",
+      "en": "Sky Sun Hat",
+      "de": "Blauer Sommerhut",
+      "es": "Sombrero Azul"
+    },
+    {
+      "key": "item.glasses_pink",
+      "tr": "Pembe Gözlük",
+      "en": "Pink Glasses",
+      "de": "Rosa Brille",
+      "es": "Gafas Rosa"
     }
   ]
 }

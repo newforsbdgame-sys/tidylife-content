@@ -1,5 +1,5 @@
 {
-  "contentVersion": 8,
+  "contentVersion": 9,
   "localizationPath": "localization/localization.json",
   "categories": [
     {
@@ -834,6 +834,636 @@
       "categoryId": "cat_classroom",
       "spritePath": "items/school_lunchbox.png",
       "defaultScale": 0.35
+    },
+    {
+      "itemId": "toy_teddy_pink",
+      "localizationKey": "item.toy_teddy_pink",
+      "categoryId": "cat_toy",
+      "spritePath": "items/toy_teddy_pink.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "toy_teddy_blue",
+      "localizationKey": "item.toy_teddy_blue",
+      "categoryId": "cat_toy",
+      "spritePath": "items/toy_teddy_blue.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "toy_car_mint",
+      "localizationKey": "item.toy_car_mint",
+      "categoryId": "cat_toy",
+      "spritePath": "items/toy_car_mint.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "toy_car_yellow",
+      "localizationKey": "item.toy_car_yellow",
+      "categoryId": "cat_toy",
+      "spritePath": "items/toy_car_yellow.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "toy_blocks_lilac",
+      "localizationKey": "item.toy_blocks_lilac",
+      "categoryId": "cat_toy",
+      "spritePath": "items/toy_blocks_lilac.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "pillow_mint",
+      "localizationKey": "item.pillow_mint",
+      "categoryId": "cat_pillow",
+      "spritePath": "items/pillow_mint.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "mug_lilac",
+      "localizationKey": "item.mug_lilac",
+      "categoryId": "cat_mug",
+      "spritePath": "items/mug_lilac.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "mug_yellow",
+      "localizationKey": "item.mug_yellow",
+      "categoryId": "cat_mug",
+      "spritePath": "items/mug_yellow.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "candle_rose",
+      "localizationKey": "item.candle_rose",
+      "categoryId": "cat_candle",
+      "spritePath": "items/candle_rose.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "candle_mint",
+      "localizationKey": "item.candle_mint",
+      "categoryId": "cat_candle",
+      "spritePath": "items/candle_mint.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "book_mint",
+      "localizationKey": "item.book_mint",
+      "categoryId": "cat_book",
+      "spritePath": "items/book_mint.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "book_lavender",
+      "localizationKey": "item.book_lavender",
+      "categoryId": "cat_book",
+      "spritePath": "items/book_lavender.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "pillow_lavender",
+      "localizationKey": "item.pillow_lavender",
+      "categoryId": "cat_pillow",
+      "spritePath": "items/pillow_lavender.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "plant_pink",
+      "localizationKey": "item.plant_pink",
+      "categoryId": "cat_plant",
+      "spritePath": "items/plant_pink.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "plant_sky",
+      "localizationKey": "item.plant_sky",
+      "categoryId": "cat_plant",
+      "spritePath": "items/plant_sky.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "camera_mint",
+      "localizationKey": "item.camera_mint",
+      "categoryId": "cat_camera",
+      "spritePath": "items/camera_mint.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "garden_can_pink",
+      "localizationKey": "item.garden_can_pink",
+      "categoryId": "cat_garden",
+      "spritePath": "items/garden_can_pink.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "garden_can_yellow",
+      "localizationKey": "item.garden_can_yellow",
+      "categoryId": "cat_garden",
+      "spritePath": "items/garden_can_yellow.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "garden_can_sky",
+      "localizationKey": "item.garden_can_sky",
+      "categoryId": "cat_garden",
+      "spritePath": "items/garden_can_sky.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "garden_trowel_mint",
+      "localizationKey": "item.garden_trowel_mint",
+      "categoryId": "cat_garden",
+      "spritePath": "items/garden_trowel_mint.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "garden_trowel_pink",
+      "localizationKey": "item.garden_trowel_pink",
+      "categoryId": "cat_garden",
+      "spritePath": "items/garden_trowel_pink.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "garden_gloves_mint",
+      "localizationKey": "item.garden_gloves_mint",
+      "categoryId": "cat_garden",
+      "spritePath": "items/garden_gloves_mint.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "garden_gloves_lilac",
+      "localizationKey": "item.garden_gloves_lilac",
+      "categoryId": "cat_garden",
+      "spritePath": "items/garden_gloves_lilac.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "flower_tulip_lilac",
+      "localizationKey": "item.flower_tulip_lilac",
+      "categoryId": "cat_flower",
+      "spritePath": "items/flower_tulip_lilac.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "flower_tulip_coral",
+      "localizationKey": "item.flower_tulip_coral",
+      "categoryId": "cat_flower",
+      "spritePath": "items/flower_tulip_coral.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "flower_daisy_pink",
+      "localizationKey": "item.flower_daisy_pink",
+      "categoryId": "cat_flower",
+      "spritePath": "items/flower_daisy_pink.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "flower_rose_yellow",
+      "localizationKey": "item.flower_rose_yellow",
+      "categoryId": "cat_flower",
+      "spritePath": "items/flower_rose_yellow.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "flower_rose_lilac",
+      "localizationKey": "item.flower_rose_lilac",
+      "categoryId": "cat_flower",
+      "spritePath": "items/flower_rose_lilac.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "tool_hammer_mint",
+      "localizationKey": "item.tool_hammer_mint",
+      "categoryId": "cat_tool",
+      "spritePath": "items/tool_hammer_mint.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "tool_wrench_coral",
+      "localizationKey": "item.tool_wrench_coral",
+      "categoryId": "cat_tool",
+      "spritePath": "items/tool_wrench_coral.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "tool_screwdriver_sky",
+      "localizationKey": "item.tool_screwdriver_sky",
+      "categoryId": "cat_tool",
+      "spritePath": "items/tool_screwdriver_sky.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "tool_drill_coral",
+      "localizationKey": "item.tool_drill_coral",
+      "categoryId": "cat_tool",
+      "spritePath": "items/tool_drill_coral.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "tool_toolbox_sky",
+      "localizationKey": "item.tool_toolbox_sky",
+      "categoryId": "cat_diy",
+      "spritePath": "items/tool_toolbox_sky.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "garage_paintcan_pink",
+      "localizationKey": "item.garage_paintcan_pink",
+      "categoryId": "cat_diy",
+      "spritePath": "items/garage_paintcan_pink.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "stat_backpack_pink",
+      "localizationKey": "item.stat_backpack_pink",
+      "categoryId": "cat_stationery",
+      "spritePath": "items/stat_backpack_pink.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "stat_backpack_mint",
+      "localizationKey": "item.stat_backpack_mint",
+      "categoryId": "cat_stationery",
+      "spritePath": "items/stat_backpack_mint.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "stat_backpack_yellow",
+      "localizationKey": "item.stat_backpack_yellow",
+      "categoryId": "cat_stationery",
+      "spritePath": "items/stat_backpack_yellow.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "stat_scissors_sky",
+      "localizationKey": "item.stat_scissors_sky",
+      "categoryId": "cat_stationery",
+      "spritePath": "items/stat_scissors_sky.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "stat_scissors_mint",
+      "localizationKey": "item.stat_scissors_mint",
+      "categoryId": "cat_stationery",
+      "spritePath": "items/stat_scissors_mint.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "stat_crayons_sky",
+      "localizationKey": "item.stat_crayons_sky",
+      "categoryId": "cat_stationery",
+      "spritePath": "items/stat_crayons_sky.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "pcase_pink",
+      "localizationKey": "item.pcase_pink",
+      "categoryId": "cat_pencilcase",
+      "spritePath": "items/pcase_pink.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "pcase_mint",
+      "localizationKey": "item.pcase_mint",
+      "categoryId": "cat_pencilcase",
+      "spritePath": "items/pcase_mint.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "school_lunchbox_pink",
+      "localizationKey": "item.school_lunchbox_pink",
+      "categoryId": "cat_classroom",
+      "spritePath": "items/school_lunchbox_pink.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "fit_sneaker_sky",
+      "localizationKey": "item.fit_sneaker_sky",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_sneaker_sky.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "fit_sneaker_mint",
+      "localizationKey": "item.fit_sneaker_mint",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_sneaker_mint.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "fit_sneaker_lilac",
+      "localizationKey": "item.fit_sneaker_lilac",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_sneaker_lilac.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "bottle_mint",
+      "localizationKey": "item.bottle_mint",
+      "categoryId": "cat_bottle",
+      "spritePath": "items/bottle_mint.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "bottle_lilac",
+      "localizationKey": "item.bottle_lilac",
+      "categoryId": "cat_bottle",
+      "spritePath": "items/bottle_lilac.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "bottle_yellow",
+      "localizationKey": "item.bottle_yellow",
+      "categoryId": "cat_bottle",
+      "spritePath": "items/bottle_yellow.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "towel_lilac",
+      "localizationKey": "item.towel_lilac",
+      "categoryId": "cat_towel",
+      "spritePath": "items/towel_lilac.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "towel_sky",
+      "localizationKey": "item.towel_sky",
+      "categoryId": "cat_towel",
+      "spritePath": "items/towel_sky.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "soap_mint",
+      "localizationKey": "item.soap_mint",
+      "categoryId": "cat_soap",
+      "spritePath": "items/soap_mint.png",
+      "defaultScale": 0.29
+    },
+    {
+      "itemId": "soap_rose",
+      "localizationKey": "item.soap_rose",
+      "categoryId": "cat_soap",
+      "spritePath": "items/soap_rose.png",
+      "defaultScale": 0.31
+    },
+    {
+      "itemId": "slippers_pink",
+      "localizationKey": "item.slippers_pink",
+      "categoryId": "cat_slippers",
+      "spritePath": "items/slippers_pink.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "slippers_mint",
+      "localizationKey": "item.slippers_mint",
+      "categoryId": "cat_slippers",
+      "spritePath": "items/slippers_mint.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "bag_mint",
+      "localizationKey": "item.bag_mint",
+      "categoryId": "cat_handbag",
+      "spritePath": "items/bag_mint.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "bag_sky",
+      "localizationKey": "item.bag_sky",
+      "categoryId": "cat_handbag",
+      "spritePath": "items/bag_sky.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "bag_yellow",
+      "localizationKey": "item.bag_yellow",
+      "categoryId": "cat_handbag",
+      "spritePath": "items/bag_yellow.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "makeup_lipstick_berry",
+      "localizationKey": "item.makeup_lipstick_berry",
+      "categoryId": "cat_makeup",
+      "spritePath": "items/makeup_lipstick_berry.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "makeup_lipstick_peach",
+      "localizationKey": "item.makeup_lipstick_peach",
+      "categoryId": "cat_makeup",
+      "spritePath": "items/makeup_lipstick_peach.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "makeup_palette_lilac",
+      "localizationKey": "item.makeup_palette_lilac",
+      "categoryId": "cat_makeup",
+      "spritePath": "items/makeup_palette_lilac.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "makeup_palette_mint",
+      "localizationKey": "item.makeup_palette_mint",
+      "categoryId": "cat_makeup",
+      "spritePath": "items/makeup_palette_mint.png",
+      "defaultScale": 0.34
+    },
+    {
+      "itemId": "makeup_brush_pink",
+      "localizationKey": "item.makeup_brush_pink",
+      "categoryId": "cat_makeup",
+      "spritePath": "items/makeup_brush_pink.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "makeup_brush_mint",
+      "localizationKey": "item.makeup_brush_mint",
+      "categoryId": "cat_makeup",
+      "spritePath": "items/makeup_brush_mint.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "perfume_lilac",
+      "localizationKey": "item.perfume_lilac",
+      "categoryId": "cat_perfume",
+      "spritePath": "items/perfume_lilac.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "perfume_mint",
+      "localizationKey": "item.perfume_mint",
+      "categoryId": "cat_perfume",
+      "spritePath": "items/perfume_mint.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "hat_pink",
+      "localizationKey": "item.hat_pink",
+      "categoryId": "cat_hat",
+      "spritePath": "items/hat_pink.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "fit_yogamat_mint",
+      "localizationKey": "item.fit_yogamat_mint",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_yogamat_mint.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "fit_yogamat_pink",
+      "localizationKey": "item.fit_yogamat_pink",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_yogamat_pink.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "fit_yogamat_sky",
+      "localizationKey": "item.fit_yogamat_sky",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_yogamat_sky.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "fit_yogamat_peach",
+      "localizationKey": "item.fit_yogamat_peach",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_yogamat_peach.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "fit_ball_pink",
+      "localizationKey": "item.fit_ball_pink",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_ball_pink.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "fit_ball_lilac",
+      "localizationKey": "item.fit_ball_lilac",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_ball_lilac.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "fit_ball_sky",
+      "localizationKey": "item.fit_ball_sky",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_ball_sky.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "fit_ball_peach",
+      "localizationKey": "item.fit_ball_peach",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_ball_peach.png",
+      "defaultScale": 0.36
+    },
+    {
+      "itemId": "dumbbell_pink",
+      "localizationKey": "item.dumbbell_pink",
+      "categoryId": "cat_dumbbell",
+      "spritePath": "items/dumbbell_pink.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "dumbbell_sky",
+      "localizationKey": "item.dumbbell_sky",
+      "categoryId": "cat_dumbbell",
+      "spritePath": "items/dumbbell_sky.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "dumbbell_yellow",
+      "localizationKey": "item.dumbbell_yellow",
+      "categoryId": "cat_dumbbell",
+      "spritePath": "items/dumbbell_yellow.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "fit_sneaker_peach",
+      "localizationKey": "item.fit_sneaker_peach",
+      "categoryId": "cat_fitness",
+      "spritePath": "items/fit_sneaker_peach.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "beach_ball_pastel",
+      "localizationKey": "item.beach_ball_pastel",
+      "categoryId": "cat_beach",
+      "spritePath": "items/beach_ball_pastel.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "beach_ball_mint",
+      "localizationKey": "item.beach_ball_mint",
+      "categoryId": "cat_beach",
+      "spritePath": "items/beach_ball_mint.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "beach_ball_lilac",
+      "localizationKey": "item.beach_ball_lilac",
+      "categoryId": "cat_beach",
+      "spritePath": "items/beach_ball_lilac.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "beach_snorkel_coral",
+      "localizationKey": "item.beach_snorkel_coral",
+      "categoryId": "cat_beach",
+      "spritePath": "items/beach_snorkel_coral.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "beach_snorkel_mint",
+      "localizationKey": "item.beach_snorkel_mint",
+      "categoryId": "cat_beach",
+      "spritePath": "items/beach_snorkel_mint.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "beach_snorkel_lilac",
+      "localizationKey": "item.beach_snorkel_lilac",
+      "categoryId": "cat_beach",
+      "spritePath": "items/beach_snorkel_lilac.png",
+      "defaultScale": 0.35
+    },
+    {
+      "itemId": "beach_sunscreen_pink",
+      "localizationKey": "item.beach_sunscreen_pink",
+      "categoryId": "cat_beach",
+      "spritePath": "items/beach_sunscreen_pink.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "beach_sunscreen_mint",
+      "localizationKey": "item.beach_sunscreen_mint",
+      "categoryId": "cat_beach",
+      "spritePath": "items/beach_sunscreen_mint.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "beach_sunscreen_sky",
+      "localizationKey": "item.beach_sunscreen_sky",
+      "categoryId": "cat_beach",
+      "spritePath": "items/beach_sunscreen_sky.png",
+      "defaultScale": 0.33
+    },
+    {
+      "itemId": "hat_sky",
+      "localizationKey": "item.hat_sky",
+      "categoryId": "cat_hat",
+      "spritePath": "items/hat_sky.png",
+      "defaultScale": 0.32
+    },
+    {
+      "itemId": "glasses_pink",
+      "localizationKey": "item.glasses_pink",
+      "categoryId": "cat_glasses",
+      "spritePath": "items/glasses_pink.png",
+      "defaultScale": 0.32
     }
   ],
   "levels": [
